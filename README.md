@@ -1,7 +1,7 @@
 # VR Zombie Shooter
 
 A VR target-practice game in Unity 6: grab the rifle off the ground, aim with your
-hands, and take down nine zombies in a neon night arena.
+hands, and take down nine zombies in a purple low-poly arena.
 
 ![The view at the start: zombies standing around the arena, with the rifle within reach on the right](docs/game.png)
 
