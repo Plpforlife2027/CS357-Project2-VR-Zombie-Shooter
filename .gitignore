@@ -22,3 +22,17 @@ tmp/
 .DS_Store
 Thumbs.db
 *BurstDebugInformation_DoNotShip*/
+
+# Asset Store packs: their license doesn't allow sharing them (see the README)
+/Assets/Low Poly Guns/
+/Assets/Low Poly Guns.meta
+/Assets/Battle Music Pack DEMO/
+/Assets/Battle Music Pack DEMO.meta
+/Assets/DuNguyn/
+/Assets/DuNguyn.meta
+/Assets/FreeWeaponSFX_v1.1/
+/Assets/FreeWeaponSFX_v1.1.meta
+/Assets/Brawl Arena/
+/Assets/Brawl Arena.meta
+/Assets/3D Characters Zombie City Streets Lowpoly Pack - Lite/
+/Assets/3D Characters Zombie City Streets Lowpoly Pack - Lite.meta

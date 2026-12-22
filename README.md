@@ -27,11 +27,22 @@ Made for CS 357 (Project 2) at Pace University.
 
 ## Try it
 
-No headset needed:
+No headset needed. The models and sounds come from free Unity Asset Store packs, which I can't share here.
+Without them the project opens, but those objects are missing.
 
-1. Open the project in **Unity 6000.3** (6.3 LTS).
-2. Open `Assets/Scenes/VRROBOTSHOOTER.unity` and press Play.
-3. Move the hands with the on-screen **XR Interaction Simulator**, grab the rifle,
+1. On the Asset Store, add these to your assets:
+   [Guns Pack: Low Poly Guns Collection](https://assetstore.unity.com/packages/slug/192553),
+   [3D Characters Zombie City Streets (Lite)](https://assetstore.unity.com/packages/slug/277409),
+   [Free Pack - Bullets](https://assetstore.unity.com/packages/slug/302702),
+   [Brawl/Battle Arena Freebie](https://assetstore.unity.com/packages/slug/307330),
+   [Free Weapon Sound Effects](https://assetstore.unity.com/packages/slug/388474) and
+   [FREE Battle Music Pack](https://assetstore.unity.com/packages/slug/54023).
+2. Open the project in **Unity 6000.3** (6.3 LTS). In **Window > Package Manager >
+   My Assets**, download and import each one. They land in the folders the scene
+   expects.
+3. If anything is pink, run **Window > Rendering > Render Pipeline Converter**.
+4. Open `Assets/Scenes/VRROBOTSHOOTER.unity` and press Play.
+5. Move the hands with the on-screen **XR Interaction Simulator**, grab the rifle,
    and pull the trigger.
 
 The project is also set up for Meta Quest, through OpenXR on Android.
@@ -45,9 +56,9 @@ The project is also set up for Meta Quest, through OpenXR on Android.
 
 ## Credits
 
-The code linked above is mine. Models, sounds and the font come from asset packs:
-3D Characters Zombie City Streets Lowpoly Pack (Lite), Brawl Arena, Low Poly Guns,
-Bullets Pack by DuNguyn, FreeWeaponSFX, Battle Music Pack (demo) and BoldPixels.
+The code linked above is mine. Models and sounds come from the packs listed under
+"Try it". The font is [BoldPixels](https://yukipixels.itch.io/boldpixels) by Yūki,
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Built with Unity's
 [XR Interaction Toolkit](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.3/manual/index.html)
 and its samples.
