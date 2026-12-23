@@ -3,9 +3,9 @@
 A VR survival game in Unity 6: grab the rifle off the ground, aim with your hands,
 and stop nine zombies before they reach you.
 
-![A zombie walking toward the player with its arms out, while others wait their turn](docs/game.png)
+![Three zombies walk up to the player one after another. Each one stumbles when it is hit and falls after the third shot.](docs/gameplay.webp)
 
-*Rendered from the player's position during a round played by a test script.*
+*Real gameplay at normal speed, seen by the player. A test script does the aiming and shooting.*
 
 Made for CS 357 (Project 2) at Pace University.
 
