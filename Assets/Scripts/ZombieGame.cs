@@ -43,6 +43,9 @@ public class ZombieGame : MonoBehaviour
     {
         ShowStatus();
         hud.ShowMessage("GRAB THE RIFLE TO START");
+
+        if (!DesktopPlayer.HeadsetFound)
+            gameObject.AddComponent<DesktopPlayer>().Begin(rifle, player.head, hud.font);
     }
 
     void OnRifleGrabbed(SelectEnterEventArgs args)

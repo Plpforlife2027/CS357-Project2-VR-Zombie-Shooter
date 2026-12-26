@@ -8,6 +8,10 @@ public class WorldInstructionPanel : MonoBehaviour
 {
     [SerializeField] private Font instructionFont;
 
+    private GameObject canvasObject;
+
+    public void Hide() => canvasObject.SetActive(false);
+
 #if UNITY_EDITOR
     private void OnValidate()
     {
@@ -21,7 +25,7 @@ public class WorldInstructionPanel : MonoBehaviour
 
     private void Awake()
     {
-        GameObject canvasObject = new GameObject(
+        canvasObject = new GameObject(
             "Instruction Canvas",
             typeof(Canvas),
             typeof(CanvasScaler));

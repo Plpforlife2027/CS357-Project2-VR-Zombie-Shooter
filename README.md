@@ -7,6 +7,11 @@ and stop nine zombies before they reach you.
 
 *Real gameplay at normal speed, seen by the player. A test script does the aiming and shooting.*
 
+**[Download the game for Windows](https://github.com/Plpforlife2027/CS357-Project2-VR-Zombie-Shooter/releases/latest/download/VR-Zombie-Shooter-Windows.zip)**
+and play it with a mouse and keyboard. Unzip the whole folder first, then open
+`VR Zombie Shooter.exe`. Windows may warn you, because the game isn't signed with a
+paid certificate.
+
 Made for CS 357 (Project 2) at Pace University.
 
 ## How it works
@@ -38,10 +43,14 @@ Made for CS 357 (Project 2) at Pace University.
   gone, and then starts over ([`ZombieGame`](Assets/Scripts/ZombieGame.cs)).
 - **Moving around** (walking, turning and teleporting) comes from the toolkit's
   starter rig.
+- **Playable without a headset**
+  ([`DesktopPlayer`](Assets/Scripts/DesktopPlayer.cs)). When no headset is found, the
+  mouse and keyboard take over the VR rig. The rifle is held by the same kind of grab
+  as in VR, and its barrel turns to whatever is under the crosshair.
 
-## Try it
+## Open the project
 
-No headset needed. The models and sounds come from free Unity Asset Store packs,
+The models and sounds come from free Unity Asset Store packs,
 which I can't share here. Without them the project opens, but those objects are missing.
 
 1. On the Asset Store, add these to your assets:
@@ -56,8 +65,10 @@ which I can't share here. Without them the project opens, but those objects are 
    expects.
 3. If anything is pink, run **Window > Rendering > Render Pipeline Converter**.
 4. Open `Assets/Scenes/VRROBOTSHOOTER.unity` and press Play.
-5. Move the hands with the on-screen **XR Interaction Simulator**, grab the rifle,
-   and pull the trigger.
+5. Without a headset, walk with **WASD**, look with the **mouse**, and **left click** to
+   pick up the rifle and then to shoot. **Esc** pauses.
+
+**Zombie Shooter > Build Windows Game** makes a version that runs without Unity.
 
 The project is also set up for Meta Quest, through OpenXR on Android.
 
@@ -70,7 +81,7 @@ The project is also set up for Meta Quest, through OpenXR on Android.
 ## Credits
 
 The code linked above is mine. Models and sounds come from the packs listed under
-"Try it". The font is [BoldPixels](https://yukipixels.itch.io/boldpixels) by Yūki,
+"Open the project". The font is [BoldPixels](https://yukipixels.itch.io/boldpixels) by Yūki,
 under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 Built with Unity's
 [XR Interaction Toolkit](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.3/manual/index.html)
