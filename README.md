@@ -71,7 +71,7 @@ The project is also set up for Meta Quest, through OpenXR on Android.
 
 The code linked above is mine. Models and sounds come from the packs listed under
 "Try it". The font is [BoldPixels](https://yukipixels.itch.io/boldpixels) by Yūki,
-under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 Built with Unity's
 [XR Interaction Toolkit](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.3/manual/index.html)
 and its samples.
